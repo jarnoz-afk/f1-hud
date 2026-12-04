@@ -1,6 +1,6 @@
 {
- "name": "Post",
- "short_name": "Post",
+ "name": "SHL",
+ "short_name": "SHL",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
