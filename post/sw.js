@@ -1,3 +1,3 @@
-const C='post-v2';
+const C='post-v3';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','mail.jpg','manifest.json'])));self.skipWaiting();});
 self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});
